@@ -18,6 +18,9 @@ const palabraSlice = createSlice({
     agregarB: (state) => {
       state.value += "B";
     },
+    agregarC: (state) => {
+      state.value += "C";
+    },
     reiniciar: (state) => {
       state.value = "hola";
     },
@@ -25,6 +28,6 @@ const palabraSlice = createSlice({
 });
 
 
-export const {agregarA, agregarB, reiniciar}=palabraSlice.actions;
+export const {agregarA, agregarB, agregarC, reiniciar}=palabraSlice.actions;
 
 export default palabraSlice.reducer;

@@ -1,6 +1,6 @@
 import React from "react";
 import { useSelector, useDispatch } from "react-redux";
-import { agregarA, agregarB, reiniciar } from "./redux";
+import { agregarA, agregarB, agregarC, reiniciar } from "./redux";
 import type { RootState } from "./store";
 
 
@@ -9,29 +9,10 @@ function Contact() {
   const dispatch = useDispatch();
   return (
     <div>
-      <h1>Contact</h1>
-      {palabra}
-      <button
-        onClick={() => {
-          dispatch(agregarA());
-        }}
-      >
-        AgregarA
-      </button>
-            <button
-        onClick={() => {
-          dispatch(agregarB());
-        }}
-      >
-        AgregarB
-      </button>
-            <button
-        onClick={() => {
-          dispatch(reiniciar());
-        }}
-      >
-        Reiniciar
-      </button>
+      <button onClick={() => { dispatch(agregarA());}}>AgregarA</button>
+            <button onClick={() => { dispatch(agregarB());}}>AgregarB</button>
+            <button onClick={() => { dispatch(agregarC());}}>AgregarC</button>
+            <button onClick={() => { dispatch(reiniciar());}}>Reiniciar</button>
     </div>
   );
 }
